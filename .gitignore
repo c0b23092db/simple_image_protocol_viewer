@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Build artifacts
+main.pdb
+main.build/
+main.dist/
+main.onefile-build/
+
+# Virtual environments
+.venv
+
+# Other files and directories to ignore
+Image/
+demo/
